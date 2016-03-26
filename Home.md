@@ -1,7 +1,7 @@
 You can use this unit for lightweight logging in your application.
 
 ## How to start using it
-Download the latest version of unit from (Releases)[https://github.com/petrSchreiber/Log007/releases/]
+Download the latest version of unit from [Releases](https://github.com/petrSchreiber/Log007/releases/)
 Since then, you should be able to reference it easily as:
 
     #include "Log007.tbasicu"
