@@ -47,3 +47,6 @@ This will print out error in case any message with _error_ severity has been rec
 
 The second severity level, fatal, is even more cruel and that is where does the "license to kill" in description come from. In case you log a message with severity of _fatal_ anywhere in code, it will also stop the execution with message for user:
     agent.Note "fatal", "FileLoader", "There is no memory left to load the file"
+
+##Where to get support
+Please join us at the heart of ThinBASIC - at official forums. There is dedicated [discussion](http://www.thinbasic.com/community/showthread.php?12674-Log007-lightweight-logger-with-license-to-kill)
