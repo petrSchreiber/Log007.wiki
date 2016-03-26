@@ -24,6 +24,7 @@ Supported severity levels are:
 - warn
 
 Example of loggers use follows:
+
     agent.Note "debug", "FileLoader", "File handle is" + handle
     agent.Note "info", "FileLoader", "File opened successfuly"
     agent.Note "warn", "FileLoader", "Could not open file, retrying"
@@ -35,6 +36,7 @@ There are two more severities with special handling:
 - fatal
 
 The first one does log a message as any other, but you can use _Log007_ to query information about current logging, to make further decisions. For example:
+
     if agent.InTrouble then
       PrintL "Problem found: " + agent.LastTrouble
     else
@@ -45,6 +47,3 @@ This will print out error in case any message with _error_ severity has been rec
 
 The second severity level, fatal, is even more cruel and that is where does the "license to kill" in description come from. In case you log a message with severity of _fatal_ anywhere in code, it will also stop the execution with message for user:
     agent.Note "fatal", "FileLoader", "There is no memory left to load the file"
-
-##Where to get support
-Please join us at the heart of ThinBASIC - at official forums. There is dedicated [discussion](http://www.thinbasic.com/community/showthread.php?12563-IniFile-module-for-INI-file-handling).
