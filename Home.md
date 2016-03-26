@@ -46,6 +46,7 @@ The first one does log a message as any other, but you can use _Log007_ to query
 This will print out error in case any message with _error_ severity has been recorded previously.
 
 The second special severity level, fatal, is even more cruel and that is where does the "license to kill" in description come from. In case you log a message with severity of _fatal_ anywhere in code, it will also stop the execution with message for user displayed on screen:
+
     agent.Note "fatal", "FileLoader", "There is no memory left to load the file"
 
 ##Where to get support
