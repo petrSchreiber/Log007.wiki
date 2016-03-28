@@ -50,4 +50,4 @@ The second special severity level, fatal, is even more cruel and that is where d
     agent.Note "fatal", "FileLoader", "There is no memory left to load the file"
 
 ##Where to get support
-Please join us at the heart of ThinBASIC - at official forums. There is dedicated [discussion](http://www.thinbasic.com/community/showthread.php?12674-Log007-lightweight-logger-with-license-to-kill)
+Please join us at the heart of ThinBASIC - at official forums. There is dedicated [discussion](http://www.thinbasic.com/community/showthread.php?12676-SmartTexture-unit-for-texture-loading)
