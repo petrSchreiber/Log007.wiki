@@ -49,5 +49,13 @@ The second special severity level, fatal, is even more cruel and that is where d
 
     agent.Note "fatal", "FileLoader", "There is no memory left to load the file"
 
+In case you want to temporarily disable logging to file, you can use:
+
+    agent.TakeNotes(false)
+
+...and to enable it again:
+
+    agent.TakeNotes(true)
+
 ##Where to get support
 Please join us at the heart of ThinBASIC - at official forums. There is dedicated [discussion](http://www.thinbasic.com/community/showthread.php?12674-Log007-lightweight-logger-with-license-to-kill)
